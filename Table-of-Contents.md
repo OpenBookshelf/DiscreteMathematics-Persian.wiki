@@ -1,5 +1,3 @@
-# Table of Contents
-
 In the following, you will see the latest table of contents prepared in the book. This list is for the last point of the content production workflow and may contain content in addition to the latest published edition.
 
 ***
